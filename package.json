@@ -1,0 +1,13 @@
+{
+"name": "conector-tiktok",
+"version": "1.0.0",
+"main": "index.js",
+"scripts": {
+"start": "node index.js"
+},
+"dependencies": {
+"tiktok-live-connector": "^1.2.4",
+"ws": "^8.18.0",
+"http": "^0.0.1-security"
+}
+}
